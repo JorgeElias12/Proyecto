@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://ep-small-king-act1he9x-pooler.sa-east-1.aws.neon.tech/proyecto?sslmode=require&channel_binding=require
+    username: neondb_owner
+    password: npg_hYwZteyb2mU3
+    drive-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: none
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+  sever:
+    port: 8085
+
+
